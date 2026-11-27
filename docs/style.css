@@ -117,7 +117,7 @@ img {
     background-color: rgb(48, 48, 48);
     color: aliceblue;
     border-color: rgb(48, 48, 48);
-    margin: 4rem;
+    margin: 5rem;
     padding: 2rem;
 }
 
@@ -244,10 +244,5 @@ footer a {
 
     body.nav-open {
         overflow: hidden;
-    }
-
-    .box {
-        margin: 1rem;
-        padding: 1.2rem;
     }
 }
